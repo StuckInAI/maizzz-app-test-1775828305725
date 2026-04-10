@@ -1,0 +1,168 @@
+.section {
+  padding: 80px 0;
+  background: var(--bg-white);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(232, 74, 62, 0.1);
+  color: var(--primary);
+  padding: 4px 12px;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: var(--text-light);
+  margin-bottom: 36px;
+}
+
+.highlightGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  margin-bottom: 56px;
+}
+
+.highlightCard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.highlightCard::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--accent-color);
+  border-radius: 4px 0 0 4px;
+}
+
+.highlightCard:hover {
+  transform: translateX(4px);
+  box-shadow: var(--shadow);
+  border-color: var(--accent-color);
+}
+
+.iconWrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon {
+  font-size: 22px;
+}
+
+.cardContent {
+  flex: 1;
+}
+
+.cardLabel {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 2px;
+}
+
+.cardDesc {
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+.count {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-medium);
+  background: var(--bg-light);
+  padding: 4px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.cuisineSection {
+  margin-top: 0;
+}
+
+.cuisineTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 20px;
+}
+
+.cuisineGrid {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cuisineBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 20px;
+  background: white;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 80px;
+}
+
+.cuisineBtn:hover {
+  border-color: var(--primary);
+  background: rgba(232, 74, 62, 0.04);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.cuisineEmoji {
+  font-size: 28px;
+}
+
+.cuisineName {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-medium);
+}
+
+@media (max-width: 600px) {
+  .highlightGrid {
+    grid-template-columns: 1fr;
+  }
+}
